@@ -9,11 +9,13 @@
 
 ##使用方式：
 下载版本hxaow-commandline-1.0.0.zip<a href="https://github.com/ydzcowboy/hxaow/raw/master/version/hxaow-commandline-1.0.0.zip">点击下载</a>
->1. 解压进入安装目录
+1. 解压进入安装目录
 2. 将升级版本工程放到update下(CZYTH2016.12.30.00 为测试版本需删除)
 3. 修改conf/hxaow.conf 配置文件（具体参见[配置文件说明](https://github.com/ydzcowboy/hxaow/wiki/1.1-hxaow-配置文件说明))
-4. 使用CMD 进入安装目录下。 执行如下命令： hxaow migrate 。  依照提示进行升级。 hxaow info 查看版本信息  
-   linux 系统， 使用： ./hxaow migrate 命令。（如果权限不足，进行权限授权：chmod u+x hxaow）
+4. 使用CMD 进入安装目录下。
+   * 执行如下命令： hxaow migrate 。  依照提示进行升级。 
+   * linux 系统， 使用： ./hxaow migrate 命令。（如果权限不足，进行权限授权：chmod u+x hxaow）
+   * hxaow info 查看版本信息
 5. 执行升级后，会在安装目录，logs文件夹下，按日期生成升级文件日志。
 
 
