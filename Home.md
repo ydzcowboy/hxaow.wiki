@@ -18,6 +18,9 @@
 [[https://github.com/ydzcowboy/hxaow/blob/master/image/success.png|alt=octocat]]
    * linux 系统， 使用： ./hxaow migrate 命令。（如果权限不足，进行权限授权：chmod u+x hxaow）
    * hxaow info 查看版本信息
+[[https://github.com/ydzcowboy/hxaow/blob/master/image/info.png]]
+   * hxaow repair 当出现如下脚本错误，进行脚本修复后，需要执行此命令进行错误脚本的修复。修复后再次进行升级。
+[[https://github.com/ydzcowboy/hxaow/blob/master/image/error_version.png]]
 5. 执行升级后，会在安装目录，logs文件夹下，按日期生成升级文件日志。
 
 
