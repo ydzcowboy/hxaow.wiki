@@ -14,6 +14,7 @@
 3. 修改conf/hxaow.conf 配置文件（具体参见[配置文件说明](https://github.com/ydzcowboy/hxaow/wiki/1.1-hxaow-配置文件说明))
 4. 使用CMD 进入安装目录下。
    * 执行如下命令： hxaow migrate 。  依照提示进行升级。 
+     只有提示对应升级版本或套件【操作成功】后，说明操作成功。如下图：
    * linux 系统， 使用： ./hxaow migrate 命令。（如果权限不足，进行权限授权：chmod u+x hxaow）
    * hxaow info 查看版本信息
 5. 执行升级后，会在安装目录，logs文件夹下，按日期生成升级文件日志。
