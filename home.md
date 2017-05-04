@@ -8,8 +8,9 @@
 * 可利用hudson版本自动构建，只需要将工程xml文件放到工程根目录进行发布即可。
 
 ## 使用说明：
->下载全量版本hxaow-commandline-1.0.0.zip<a href="https://github.com/ydzcowboy/hxaow/raw/master/version/hxaow-commandline-1.0.0.zip">点击下载</a>
->下载增量升级包，替换安装工具lib 包下hxaow-commandline-1.0.0.jar <a href="https://github.com/ydzcowboy/hxaow/raw/master/version/hxaow-commandline-1.0.0.jar">点击下载</a>
+> 下载全量版本hxaow-commandline-1.0.0.zip<a href="https://github.com/ydzcowboy/hxaow/raw/master/version/hxaow-commandline-1.0.0.zip">点击下载</a>
+
+> 下载增量升级包，替换安装工具lib 包下hxaow-commandline-1.0.0.jar <a href="https://github.com/ydzcowboy/hxaow/raw/master/version/hxaow-commandline-1.0.0.jar">点击下载</a>
 1. 解压进入安装目录
 2. 将升级版本工程放到update下(CZYTH2016.12.30.00 为测试版本需删除)
 3. 修改conf/hxaow.conf 配置文件（具体参见[配置文件说明](https://github.com/ydzcowboy/hxaow/wiki/1.1-hxaow-配置文件说明))
